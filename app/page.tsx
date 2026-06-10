@@ -201,8 +201,8 @@ export default function Home() {
   const pageBg = useTransform(scrollYProgress, [0, 0.5, 1], activePalette);
 
   const skills: Record<string, string[]> = {
-    "Content creation": ["Threads", "Storytelling", "Educational Post", "Articles", "Video Editing", "Educative videos"],
-    "Event Hosting": ["IRL Events", "Media Strategist"]
+    "Content creation": ["Storytelling", "Educational Videos", "Video Editor", "Content Writer"],
+    
   };
 
   const projects = [
@@ -293,7 +293,7 @@ My Content:
       repo: "",
     },
     {
-      title: "Ranest (Superteam bounty)",
+      title: "Raenest (Superteam bounty)",
       type: "WEB3",
       desc: `I participated in a content bounty on storytelling and campaign creation around making global payments easier for freelancers. 
 
@@ -334,7 +334,7 @@ My Contents:
     {
       role: "Content Creation & Community Growth",
       company: "Freelance / Independent",
-      period: "2024 - Present",
+      period: "2025 - Present",
       points: [
         "Created video and written content for Web3 brands and projects across multiple ecosystems.",
         "Developed storytelling-driven campaigns that increased awareness, engagement, and user onboarding.",
@@ -343,23 +343,14 @@ My Contents:
       ],
     },
     {
-      role: "Ambassadorships",
-      company: "Multiple Web3 Projects",
-      period: "2024 - Present",
-      points: [
-        "Created promotional and educational content to bring awareness and user understanding",
-        "Supported community growth through consistent content and engagement",
-        "Helped translate technical features to content users can easily understand"
-      ],
-    },
-    {
-      role: "Event Hosting",
+      role: "Event Hosting & Ambassadorships",
       company: "Meet Ups",
-      period: "2024 - Present",
+      period: "2026 - Present",
       points: [
         "Hosted and facilitated Web3 community events and educational sessions.",
         "Led user onboarding activities, helping newcomers navigate tools and platforms.",
         "Organized interactive discussions that encouraged learning, networking, and community participation.",
+        "Successfully hosted MetaMask's first Builder Night in Owerri, bringing together builders, creators, and Web3 enthusiasts."
       ],
     },
 
@@ -462,7 +453,7 @@ My Contents:
                 width={280}
                 height={280}
                 priority
-                className="relative h-70 w-70 rounded-full border-4 border-pink-700 object-cover shadow-xl"
+                className="relative h-70 w-70 rounded-full border-4 border-pink-700 object-fill shadow-xl"
               />
             </motion.div>
 
@@ -554,7 +545,7 @@ My Contents:
                 <ul className="space-y-4 text-sm text-slate-700">
                   <li>📍 Based in Lagos, Nigeria</li>
                   <li>💼 2+ Years Experience</li>
-                  <li>🔗 Platform: X, Discord, LinkedIn and Telgram</li>
+                  <li>🔗 Platform: X, Discord, LinkedIn and Telegram</li>
                   <li>🔗 Core areas: content creator, irl event host, content writer</li>
                 </ul>
               </motion.div>
